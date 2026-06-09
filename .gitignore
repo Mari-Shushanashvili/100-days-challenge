@@ -1,0 +1,28 @@
+# Credentials & Secrets
+*.pem
+*.key
+*.pfx
+*.env
+secrets.tfvars
+credentials
+.aws/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.tfstate.lock.info
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Ansible
+*.retry
